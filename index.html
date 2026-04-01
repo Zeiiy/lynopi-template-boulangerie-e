@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{nom}} — {{type_activite}} {{commune}}</title>
+<meta name="description" content="{{nom}}, {{type_activite}} artisanale a {{commune}}. Pains, viennoiseries et patisseries faits maison. {{adresse}}, {{code_postal}} {{commune}}.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="site-wrapper">
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <a href="#" class="navbar-logo">{{nom}}</a>
+  <ul class="navbar-links">
+    <li><a href="#produits">Produits</a></li>
+    <li><a href="#savoir-faire">Savoir-faire</a></li>
+    <li><a href="#avis">Avis</a></li>
+    <li><a href="#horaires">Horaires</a></li>
+  </ul>
+  <a href="tel:{{telephone}}" class="navbar-phone">
+    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.72 11.72 0 003.66.59 1 1 0 011 1v3.59a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.59a1 1 0 011 1 11.72 11.72 0 00.59 3.66 1 1 0 01-.24 1.01l-2.2 2.2z"/></svg>
+    {{telephone}}
+  </a>
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#produits">Produits</a>
+  <a href="#savoir-faire">Savoir-faire</a>
+  <a href="#avis">Avis</a>
+  <a href="#horaires">Horaires</a>
+  <a href="tel:{{telephone}}">{{telephone}}</a>
+</div>
+
+<!-- ===== HERO — Full-bleed ===== -->
+<section class="hero">
+  <div class="hero-image">
+    <img src="{{hero_photo}}" alt="{{nom}} — {{type_activite}} a {{commune}}" loading="eager">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <span class="hero-label">{{type_activite}}</span>
+    <h1>{{hero_title}}</h1>
+    <p>{{hero_subtitle}}</p>
+    <a href="#produits" class="hero-cta">Decouvrir nos produits</a>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+    <span>{{note_google}}/5 — {{nb_avis}} avis</span>
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon trust-icon--pin" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 7a2.5 2.5 0 010 4.5z"/></svg>
+    <span>{{commune}}</span>
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon trust-icon--heart" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+    <span>Fait maison</span>
+  </div>
+</div>
+
+<!-- ===== PRODUITS ===== -->
+<section class="produits" id="produits">
+  <div class="produits-header reveal">
+    <span class="section-label">nos creations</span>
+    <h2 class="section-title">La Vitrine</h2>
+  </div>
+  <div class="produits-grid">
+    <div class="produit-card reveal"><div class="produit-card-img"><img src="{{produit_photo_1}}" alt="{{produit_nom_1}}" loading="lazy"></div><div class="produit-card-body"><h3>{{produit_nom_1}}</h3></div></div>
+    <div class="produit-card reveal"><div class="produit-card-img"><img src="{{produit_photo_2}}" alt="{{produit_nom_2}}" loading="lazy"></div><div class="produit-card-body"><h3>{{produit_nom_2}}</h3></div></div>
+    <div class="produit-card reveal"><div class="produit-card-img"><img src="{{produit_photo_3}}" alt="{{produit_nom_3}}" loading="lazy"></div><div class="produit-card-body"><h3>{{produit_nom_3}}</h3></div></div>
+    <div class="produit-card reveal"><div class="produit-card-img"><img src="{{produit_photo_4}}" alt="{{produit_nom_4}}" loading="lazy"></div><div class="produit-card-body"><h3>{{produit_nom_4}}</h3></div></div>
+    <div class="produit-card reveal"><div class="produit-card-img"><img src="{{produit_photo_5}}" alt="{{produit_nom_5}}" loading="lazy"></div><div class="produit-card-body"><h3>{{produit_nom_5}}</h3></div></div>
+    <div class="produit-card reveal"><div class="produit-card-img"><img src="{{produit_photo_6}}" alt="{{produit_nom_6}}" loading="lazy"></div><div class="produit-card-body"><h3>{{produit_nom_6}}</h3></div></div>
+  </div>
+</section>
+
+<!-- ===== SAVOIR-FAIRE — Timeline ===== -->
+<section class="savoir-faire" id="savoir-faire">
+  <div class="savoir-faire-header reveal">
+    <span class="section-label">notre passion</span>
+    <h2 class="section-title">Notre Savoir-Faire</h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-number">01</div>
+      <div class="timeline-content">
+        <h3>Farines selectionnees</h3>
+        <p>Des farines de ble francais, moulues sur pierre, pour un pain authentique et savoureux.</p>
+      </div>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-number">02</div>
+      <div class="timeline-content">
+        <h3>Levain naturel</h3>
+        <p>Un levain cultive avec soin, qui donne a nos pains leur caractere unique et leur longue conservation.</p>
+      </div>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-number">03</div>
+      <div class="timeline-content">
+        <h3>Cuisson au four a pierre</h3>
+        <p>Chaque fournee est cuite au four traditionnel pour une croute doree et un coeur moelleux.</p>
+      </div>
+    </div>
+  </div>
+  <div class="savoir-faire-about reveal">
+    <p>{{about_text}}</p>
+  </div>
+</section>
+
+<!-- ===== AVIS GOOGLE ===== -->
+<section class="avis" id="avis">
+  <div class="avis-header reveal">
+    <span class="section-label">ils nous font confiance</span>
+    <h2 class="section-title">Avis de nos clients</h2>
+  </div>
+  <div class="avis-grid">
+    <div class="avis-card reveal">
+      <div class="avis-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div>
+      <p class="avis-text">"{{avis_1_text}}"</p>
+      <div class="avis-author">{{avis_1_nom}}</div>
+    </div>
+    <div class="avis-card reveal">
+      <div class="avis-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div>
+      <p class="avis-text">"{{avis_2_text}}"</p>
+      <div class="avis-author">{{avis_2_nom}}</div>
+    </div>
+    <div class="avis-card reveal">
+      <div class="avis-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div>
+      <p class="avis-text">"{{avis_3_text}}"</p>
+      <div class="avis-author">{{avis_3_nom}}</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HORAIRES + MAP ===== -->
+<section class="horaires-map" id="horaires">
+  <div class="horaires-map-inner">
+    <div class="horaires-section reveal">
+      <span class="section-label">nous trouver</span>
+      <h2 class="section-title">Horaires d'ouverture</h2>
+      <table class="horaires-table">
+        <tr data-day="1"><td>Lundi</td><td>{{horaires_lundi}}</td></tr>
+        <tr data-day="2"><td>Mardi</td><td>{{horaires_mardi}}</td></tr>
+        <tr data-day="3"><td>Mercredi</td><td>{{horaires_mercredi}}</td></tr>
+        <tr data-day="4"><td>Jeudi</td><td>{{horaires_jeudi}}</td></tr>
+        <tr data-day="5"><td>Vendredi</td><td>{{horaires_vendredi}}</td></tr>
+        <tr data-day="6"><td>Samedi</td><td>{{horaires_samedi}}</td></tr>
+        <tr data-day="0"><td>Dimanche</td><td>{{horaires_dimanche}}</td></tr>
+      </table>
+      <div class="horaires-cta">
+        <a href="tel:{{telephone}}" class="btn-primary"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.72 11.72 0 003.66.59 1 1 0 011 1v3.59a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.59a1 1 0 011 1 11.72 11.72 0 00.59 3.66 1 1 0 01-.24 1.01l-2.2 2.2z"/></svg>Appeler</a>
+        <a href="https://wa.me/{{whatsapp_number}}" class="btn-outline" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.01a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.521-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c-.001 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination={{latitude}},{{longitude}}" class="btn-outline" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 7a2.5 2.5 0 010 4.5z"/></svg>Y aller</a>
+      </div>
+    </div>
+    <div class="map-section reveal">
+      <iframe src="{{maps_embed_url}}" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte {{nom}}"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-name">{{nom}}</div>
+  <div class="footer-address">{{adresse}}, {{code_postal}} {{commune}}</div>
+  <div class="footer-credit">Site realise par <a href="https://lynopi.com" target="_blank" rel="noopener">Lynopi</a></div>
+</footer>
+
+<!-- ===== STICKY MOBILE CTA ===== -->
+<div class="sticky-cta">
+  <a href="tel:{{telephone}}" class="cta-phone"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.72 11.72 0 003.66.59 1 1 0 011 1v3.59a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.59a1 1 0 011 1 11.72 11.72 0 00.59 3.66 1 1 0 01-.24 1.01l-2.2 2.2z"/></svg>Appeler</a>
+  <a href="https://wa.me/{{whatsapp_number}}" class="cta-whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.01a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.981.998-3.648-.235-.374a9.86 9.86 0 01-1.521-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c-.001 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination={{latitude}},{{longitude}}" class="cta-map" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 7a2.5 2.5 0 010 4.5z"/></svg>Y aller</a>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),menu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){burger.classList.toggle('active');menu.classList.toggle('open');document.body.classList.toggle('menu-open');});
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){burger.classList.remove('active');menu.classList.remove('open');document.body.classList.remove('menu-open');});});
+
+  var navbar=document.getElementById('navbar');
+  window.addEventListener('scroll',function(){if(window.pageYOffset>50)navbar.classList.add('scrolled');else navbar.classList.remove('scrolled');},{passive:true});
+
+  var today=new Date().getDay();
+  document.querySelectorAll('.horaires-table tr[data-day]').forEach(function(r){if(parseInt(r.getAttribute('data-day'))===today)r.classList.add('today');});
+
+  var prefersReduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!prefersReduced&&'IntersectionObserver' in window){var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});},{threshold:0.15,rootMargin:'0px 0px -40px 0px'});document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});}else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});}
+})();
+</script>
+</body>
+</html>
